@@ -1,0 +1,5 @@
+欢迎来到 RPGCoreV3 中文 wiki!
+
+== [[下载最新的配置文件 (更新到 3.8.37-FINAL)|https://www.dropbox.com/s/meu8mrmxwjsjqx1/CraftRPGCore_3_8_37_minecraft_1_16_3.zip?dl=1]] ==
+
+如果你已经熟悉了RPGCore，并且想看看它能被维护到什么程度，你可以使用这些作为你的配置。这是一个庞大的技能、物品、材料、消耗品等资源库，足以让一个服务器自成一体。
