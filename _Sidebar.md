@@ -1,5 +1,3 @@
-__NOTOC__
-
 ==== General ====
 * [[Hardcoded Attributes]]
 * [[Advanced Terminology]]
