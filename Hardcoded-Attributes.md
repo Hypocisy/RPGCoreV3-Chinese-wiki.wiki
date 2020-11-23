@@ -6,45 +6,41 @@
 
 | 属性(Attribute) | 类型(Type) | 用法(Usage) | 默认值(Defaults) |
 |-|-|-|-|
-| EXP\_GAIN\_RATE | Entity | 所获经验的倍数 | 1.0 |
-| EXP\_GIVE\_RATE | Entity | 给予经验的倍数 | 1.0 |
-| AFFIXEXPANSION | Entity | 词缀效果的倍数 | 1.0 |
-| SOCKETEXPANSION | Entity | 镶嵌效果的倍数 | 1.0 |
-| IMPLICITEXPANSION | Entity | 牵连效应的倍数 | 1.0 |
-| GLOBAL\_BLOOD\_MAGIC | Entity | 所有技能均使用血魔法 | 0.0 |
-| LOCAL\_BLOOD\_MAGIC | Skill | 使用血魔法进行联动技能 | 0.0 |
-| ATTACK\_SPEED | Entity |  应用**修改器**于 [移动速度](https://minecraft.gamepedia.com/Attribute) | 0.0 |
-| MOVEMENT\_SPEED | Entity | 应用**修改器**于 [攻击速度](https://minecraft.gamepedia.com/Attribute) | 0.0 |
-| KNOCKBACK\_TAKE | Entity | Currently not used | 1.0 |
-| KNOCKBACK\_GIVE | Entity | Currently not used | 1.0 |
-| SOUL\_DURATION | Entity | Ticks until souls start decaying | 600 |
-| SOUL\_AMOUNT | Entity | Maximum souls on an entity | 20 |
-| SOUL\_GIVE | Entity | Chance to give away a soul on kill | 0.1 |
-| SOUL\_TAKE | Entity | Chance to gain a soul on kill | 0.0 |
-| DODGE\_CHANCE | Entity | Chance to neutralize damage by dodge | 0.0 |
-| BLOCK\_CHANCE | Entity | Chance to neturalize damage by block | 0.0 |
-| CULLING\_CHANCE | Entity | Chance to instant kill target at low life | 0.0 |
-| CULLING\_THRESHOLD | Entity | Threshold to consider on low life | 0.1 |
-| DODGE\_CHANCE | Combat | Chance to neutralize damage by dodge | 0.0 |
-| BLOCK\_CHANCE | Combat | Chance to neturalize damage by block | 0.0 |
-| CULLING\_CHANCE | Combat | Chance to instant kill target at low life | 0.0 |
-| CULLING\_THRESHOLD | Combat | Threshold to consider on low life | 0.1 |
-| CRIT\_CHANCE | Combat | Chance for damage to be critical | 0.0 |
-| CRIT\_DAMAGE | Combat | Extra damage multiplier with crits | 0.0 |
-| CRIT\_DEFENSE | Combat | Less damage taken from crits | 0.0 |
-| ITEM\_QUANTITY | Entity | Quantity of items dropped, | 0 |
-| ITEM\_FORTUNE | Entity | Select lower weighted item | 0 |
-| ITEM\_SKILL\_DROP | Entity | Drop generic skills used by monster | 0 |
-| AGGRO\_RANGE | Entity | Range in which mob picks enemies | 8 |
-| AGGRO\_RATE | Entity | Threat against hostile mobs | 1 |
-| AGGRO\_RATE | Combat | Multiplied with attacker threat | 1 |
-| MINION\_TYPE\_LIMIT | Entity | Concurrent summon types | 1 |
-| AID\_PARENT\_ATTACK | Entity | attack parent target | 0 |
-| AID-PARENT\_DEFEND | Entity | attack parent assaulter| 0 |
-| MOB\_ATTACK\_SPEED | Entity | melee attack rate | 0 |
-| MOB\_CAST\_SPEED | Entity | spell casts rate | 0 |
-| MOB\_SHOOT\_SPEED | Entity | shooting bows rate | 0 |
-| EXP\_MULTIPLIER | Combat | Resulting exp multiplier | gain*give |
+| EXP\_GAIN\_RATE | 实体 | 所获经验的加成 | 1.0 |
+| EXP\_GIVE\_RATE | 实体 | 给予经验的加成 | 1.0 |
+| AFFIXEXPANSION | 实体 | 词缀效果的加成 | 1.0 |
+| SOCKETEXPANSION | 实体 | 镶嵌效果的加成 | 1.0 |
+| IMPLICITEXPANSION | 实体 | 牵连效应的加成 | 1.0 |
+| GLOBAL\_BLOOD\_MAGIC | 实体 | 所有技能均使用血魔法 | 0.0 |
+| LOCAL\_BLOOD\_MAGIC | 技能 | 使用血魔法进行联动技能 | 0.0 |
+| ATTACK\_SPEED | 实体 |  应用**修改器**于 [移动速度](https://minecraft.gamepedia.com/Attribute) | 0.0 |
+| MOVEMENT\_SPEED | 实体 | 应用**修改器**于 [攻击速度](https://minecraft.gamepedia.com/Attribute) | 0.0 |
+| KNOCKBACK\_TAKE | 实体 | 当前未使用 | 1.0 |
+| KNOCKBACK\_GIVE | 实体 | 当前未使用 | 1.0 |
+| SOUL\_DURATION | 实体 | 直到灵魂腐烂的 [Ticks](https://minecraft-zh.gamepedia.com/%E5%88%BB) | 600 |
+| SOUL\_AMOUNT | 实体 | 一个实体的最大灵魂数量 | 20 |
+| SOUL\_GIVE | 实体 | 被击杀时自己掉落灵魂的几率 | 0.1 |
+| SOUL\_TAKE | 实体 | 击杀实体时获得灵魂的几率 | 0.0 |
+| DODGE\_CHANCE | 实体 | 闪避抵消伤害的几率 | 0.0 |
+| BLOCK\_CHANCE | 实体 | 通过格挡抵消伤害的几率 | 0.0 |
+| CULLING\_CHANCE | 实体 | 在低血量时瞬杀目标的几率 | 0.0 |
+| CULLING\_THRESHOLD | 实体 | 定义低血量标准 | 0.1 |
+| CRIT\_CHANCE | 战斗 | 伤害达到临界值的几率 | 0.0 |
+| CRIT\_DAMAGE | 战斗 | 暴击的额外伤害倍数 | 0.0 |
+| CRIT\_DEFENSE | 战斗 | 减少暴击造成的伤害 | 0.0 |
+| ITEM\_QUANTITY | 实体 | 掉落物品的数量 | 0 |
+| ITEM\_FORTUNE | 实体 | 是否选择较低权重物品 | 0 |
+| ITEM\_SKILL\_DROP | 实体 | 是否掉落怪物使用的通用技能 | 0 |
+| AGGRO\_RANGE | 实体 | Range in which mob picks enemies | 8 |
+| AGGRO\_RATE | 实体 | Threat against hostile mobs | 1 |
+| AGGRO\_RATE | 战斗 | Multiplied with attacker threat | 1 |
+| MINION\_TYPE\_LIMIT | 实体 | Concurrent summon types | 1 |
+| AID\_PARENT\_ATTACK | 实体 | attack parent target | 0 |
+| AID-PARENT\_DEFEND | 实体 | attack parent assaulter| 0 |
+| MOB\_ATTACK\_SPEED | 实体 | melee attack rate | 0 |
+| MOB\_CAST\_SPEED | 实体 | spell casts rate | 0 |
+| MOB\_SHOOT\_SPEED | 实体 | shooting bows rate | 0 |
+| EXP\_MULTIPLIER | 战斗 | Resulting exp multiplier | gain*give |
 
 ## Hardcoded Generated Attributes
 
